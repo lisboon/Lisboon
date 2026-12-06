@@ -1,8 +1,18 @@
 ## Olá, eu sou o Wendel Lisbôa
 
+<a href="https://www.linkedin.com/in/wlisboon/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/wlisboa178" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" width="40" height="40" alt="Instagram" /></a>
+<a href="https://github.com/lisboon" target="_blank"><img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" /></a>
+
+<img align="right" src="https://i.pinimg.com/originals/11/75/80/117580671d043f0dd1f2c0f7ee21aa22.gif" width="230" alt="" />
+
 Engenheiro backend no Brasil. Construo plataformas SaaS multi-tenant em NestJS e Go, da API e filas de processamento a SSO, telemetria e emissão de notas fiscais. Por fora, estudo programação de gameplay em C++ e Unreal Engine 5.
 
-[LinkedIn](https://www.linkedin.com/in/wlisboon/)
+- Estudando gameplay programming em C++ e Unreal Engine 5 com o curso do Tom Looman
+- No backend, me aprofundando em DDD, arquitetura hexagonal e sistemas orientados a eventos
+- Me chame no LinkedIn para conversar sobre backend ou Unreal
+
+<br clear="right" />
 
 ## [Action Roguelike em C++ e Unreal Engine 5](https://github.com/lisboon/Roguelike)
 
