@@ -11,7 +11,7 @@
 <br />
 <br />
 
-Olá, me chamo **Wendel Lisbôa**, sou do Brasil e atualmente trabalho como **Engenheiro Backend** 🚀.
+Olá, me chamo **Wendel Lisbôa**, sou do Brasil e atualmente trabalho como **Desenvolvedor Backend** 🚀.
 
 **Meus interesses pessoais:**
 
