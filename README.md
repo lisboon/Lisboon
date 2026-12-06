@@ -18,7 +18,7 @@ Olá, me chamo **Wendel Lisbôa**, sou do Brasil e atualmente trabalho como **En
   <img align="right" alt="GIF" src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" width="400px" />
 
 - 💼 Construo sistemas backend em **NestJS e Go**: APIs, filas de processamento, SSO, integrações com ERP e emissão de notas fiscais;
-- 🎮 Desenvolvo jogos em **C++ e Unreal Engine 5**, base que construí com o curso [Professional Game Development in C++ and Unreal Engine 5](https://tomlooman.com/courses/unrealengine-cpp/) do Tom Looman;
+- 🎮 Desenvolvo jogos em **C++ e Unreal Engine 5**;
 - 🌱 Estou me aprofundando em **DDD, arquitetura hexagonal e sistemas orientados a eventos**;
 - 💬 Pergunte-me sobre backend, arquitetura de software ou Unreal;
 - 📫 Me encontre no <a href="https://www.linkedin.com/in/wlisboon/" target="_blank">LinkedIn</a>.
