@@ -11,13 +11,13 @@
 <br />
 <br />
 
-Olá, me chamo **Wendel Lisbôa**, sou do Brasil e atualmente trabalho como **Desenvolvedor Backend** 🚀.
+Olá, me chamo **Wendel Lisbôa**, sou do Brasil e atualmente trabalho como **Engenheiro Backend** 🚀.
 
 **Meus interesses pessoais:**
 
   <img align="right" alt="GIF" src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" width="400px" />
 
-- 💼 Construo sistemas backend em **NestJS e Go**: APIs, filas de processamento, SSO, integrações com ERP e emissão de notas fiscais;
+- 💼 Construo sistemas backend em **NestJS e Go**: APIs, filas de processamento e SSO;
 - 🎮 Desenvolvo jogos em **C++ e Unreal Engine 5**;
 - 🌱 Estou me aprofundando em **DDD, arquitetura hexagonal e sistemas orientados a eventos**;
 - 💬 Pergunte-me sobre backend, arquitetura de software ou Unreal;
