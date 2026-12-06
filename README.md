@@ -1,56 +1,33 @@
-<h2>Hi, I'm Wendel Lisbôa</h2>
-<img align='right' src="https://i.pinimg.com/originals/11/75/80/117580671d043f0dd1f2c0f7ee21aa22.gif" width="230">
+## Olá, eu sou o Wendel Lisbôa
 
-<p><em>Backend Engineer · NestJS / TypeScript · SaaS multi-tenant</em></p>
+Engenheiro backend no Brasil. Na [VF Par](https://github.com/VFPAR) construo plataformas SaaS multi-tenant em NestJS e Go, da API e filas de processamento a SSO, telemetria e emissão de notas fiscais. Por fora, estudo programação de gameplay em C++ e Unreal Engine 5.
 
-<p align="start">
-  <a href="https://www.linkedin.com/in/wlisboon/" target="_blank">
-    <img src="https://camo.githubusercontent.com/94e82429715f885f6a06babc248c6ae730e23197ccf614aff1736cc5031b20c1/68747470733a2f2f692e6962622e636f2f4b7832475372542f6c696e6b6564696e2e706e67" width="40px" height="40px" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/wlisboa178" target="_blank">
-    <img src="https://camo.githubusercontent.com/db7bf7e840cdfe8396bec6bf004de4f731a95ce467f63c31aff6c2de2fdad7e6/68747470733a2f2f63646e2e69636f6e2d69636f6e732e636f6d2f69636f6e73322f313231312f504e472f3531322f313439313537393630322d79756d6d696e6b79736f6369616c6d6564696133365f38333036372e706e67" width="40px" height="40px" alt="Instagram" />
-  </a>
-  <a href="https://github.com/Lisboon" target="_blank">
-    <img src="https://camo.githubusercontent.com/2f79af849fcd705dc9c34586ff580142e484eb23a75bf9bc0ebf1403c503204f/68747470733a2f2f63646e2e69636f6e73636f75742e636f6d2f69636f6e2f667265652f706e672d3235362f6769746875622d3130382d3433383030382e706e67" width="40px" height="40px" alt="GitHub" />
-  </a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/wlisboon/)
 
----
+## [Action Roguelike em C++ e Unreal Engine 5](https://github.com/lisboon/Roguelike)
 
-### What I do
+Um action roguelike feito na Unreal Engine 5.8 acompanhando o curso [Professional Game Development in C++ and Unreal Engine 5](https://tomlooman.com/courses/unrealengine-cpp/), de Tom Looman: sistema de habilidades próprio, IA de inimigos e gameplay escritos em C++.
 
-I build backends that survive scale (and team turnover).
-Production work is in **NestJS / TypeScript** with PostgreSQL, Redis, Docker and AWS, applying Clean Architecture and Domain-Driven Design on multi-tenant (B2B) SaaS.
+C++ · Unreal Engine 5
 
-On the side, I explore **game systems programming in Unreal Engine 5 (C++)**: plugin development and editor tooling.
+## [Distributed Wagering Processor](https://github.com/lisboon/app-backend-challenge)
 
----
+Serviço de wallets e apostas para provedores de jogos. Recebe apostas, prêmios e reversões por HTTP e pela fila SQS, aplica cada efeito financeiro uma única vez mesmo com reenvios e várias instâncias, mantém um ledger imutável e publica os eventos por uma outbox transacional.
 
-### Stack
+NestJS · MikroORM · PostgreSQL · AWS SQS · Prometheus · Bun · [Arquitetura](https://github.com/lisboon/app-backend-challenge/blob/main/ARCHITECTURE.md)
 
-```cpp
-struct Lisboa {
-    FString Role = TEXT("Backend Engineer");
+## [NestJS Clean Architecture](https://github.com/lisboon/nestjs-clean-architecture)
 
-    TArray<FString> Core = {
-        TEXT("NestJS"), TEXT("TypeScript"), TEXT("Node.js"),
-        TEXT("PostgreSQL"), TEXT("Prisma"), TEXT("Redis")
-    };
+Template de NestJS pronto para produção, com DDD e arquitetura hexagonal: autenticação JWT, rate limiting, Swagger, Prisma com PostgreSQL e Docker para desenvolvimento e produção.
 
-    TArray<FString> Architecture = {
-        TEXT("DDD"), TEXT("Clean Architecture"),
-        TEXT("Event-Driven"), TEXT("Multi-tenant")
-    };
+NestJS · Prisma · PostgreSQL · Docker · Jest
 
-    TArray<FString> Infrastructure = {
-        TEXT("Docker"), TEXT("AWS"), TEXT("CI/CD"), TEXT("Git")
-    };
+## Stack
 
-    TArray<FString> Exploring = {
-        TEXT("Unreal Engine 5"), TEXT("Plugin Systems"),
-        TEXT("Editor Tooling"), TEXT("C++ & GO")
-    };
-};
-```
-
----
+| | |
+|---|---|
+| **Backend** | TypeScript, NestJS, Go, Node.js |
+| **Dados e mensageria** | PostgreSQL, Redis, BullMQ, RabbitMQ, AWS SQS |
+| **Frontend e mobile** | React, Next.js, React Native (Expo), Tailwind CSS |
+| **Infraestrutura** | Docker, AWS, Terraform, GitHub Actions |
+| **Jogos** | C++, Unreal Engine 5 |
