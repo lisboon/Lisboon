@@ -1,6 +1,6 @@
 ## Olá, eu sou o Wendel Lisbôa
 
-Engenheiro backend no Brasil. Na [VF Par](https://github.com/VFPAR) construo plataformas SaaS multi-tenant em NestJS e Go, da API e filas de processamento a SSO, telemetria e emissão de notas fiscais. Por fora, estudo programação de gameplay em C++ e Unreal Engine 5.
+Engenheiro backend no Brasil. Construo plataformas SaaS multi-tenant em NestJS e Go, da API e filas de processamento a SSO, telemetria e emissão de notas fiscais. Por fora, estudo programação de gameplay em C++ e Unreal Engine 5.
 
 [LinkedIn](https://www.linkedin.com/in/wlisboon/)
 
@@ -24,10 +24,22 @@ NestJS · Prisma · PostgreSQL · Docker · Jest
 
 ## Stack
 
-| | |
-|---|---|
-| **Backend** | TypeScript, NestJS, Go, Node.js |
-| **Dados e mensageria** | PostgreSQL, Redis, BullMQ, RabbitMQ, AWS SQS |
-| **Frontend e mobile** | React, Next.js, React Native (Expo), Tailwind CSS |
-| **Infraestrutura** | Docker, AWS, Terraform, GitHub Actions |
-| **Jogos** | C++, Unreal Engine 5 |
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=ts,nestjs,go,nodejs" />
+
+**Dados e mensageria**
+
+<img src="https://skillicons.dev/icons?i=postgres,redis,rabbitmq" />
+
+**Frontend e mobile**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" />
+
+**Infraestrutura**
+
+<img src="https://skillicons.dev/icons?i=docker,aws,terraform,githubactions" />
+
+**Jogos**
+
+<img src="https://skillicons.dev/icons?i=cpp,unreal" />
