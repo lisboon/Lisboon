@@ -21,7 +21,7 @@ Olá, me chamo **Wendel Lisbôa**, sou do Brasil e atualmente trabalho como **En
 - 👨‍💻 Estou estudando **C++ e Unreal Engine 5** com o curso de gameplay programming do Tom Looman;
 - 🌱 Estou me aprofundando em **DDD, arquitetura hexagonal e sistemas orientados a eventos**;
 - 💬 Pergunte-me sobre backend, arquitetura de software ou Unreal;
-- 📫 Me encontre no <a href="https://www.linkedin.com/in/lisboon/" target="_blank">LinkedIn</a>.
+- 📫 Me encontre no <a href="https://www.linkedin.com/in/lisbooon/" target="_blank">LinkedIn</a>.
 
 <br />
 <br />
