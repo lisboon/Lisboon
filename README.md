@@ -4,7 +4,7 @@
 <a href="https://www.instagram.com/wlisboa178" target="_blank">
   <img src="https://cdn.icon-icons.com/icons2/1211/PNG/512/1491579602-yumminkysocialmedia36_83067.png" width="48px" height="48px">
 </a> 
-<a href="https://www.linkedin.com/in/lisbooon/" target="_blank">
+<a href="https://www.linkedin.com/in/wlisboon/" target="_blank">
   <img src="https://i.ibb.co/Kx2GSrT/linkedin.png" width="48px" height="48px">
 </a>
 
@@ -17,11 +17,11 @@ Olá, me chamo **Wendel Lisbôa**, sou do Brasil e atualmente trabalho como **En
 
   <img align="right" alt="GIF" src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" width="400px" />
 
-- 💼 Construo plataformas **SaaS multi-tenant** em NestJS e Go, da API e filas de processamento a SSO e emissão de notas fiscais;
-- 👨‍💻 Estou estudando **C++ e Unreal Engine 5** com o curso de gameplay programming do Tom Looman;
+- 💼 Construo sistemas backend em **NestJS e Go**: APIs, filas de processamento, SSO, integrações com ERP e emissão de notas fiscais;
+- 🎮 Desenvolvo jogos em **C++ e Unreal Engine 5**, base que construí com o curso [Professional Game Development in C++ and Unreal Engine 5](https://tomlooman.com/courses/unrealengine-cpp/) do Tom Looman;
 - 🌱 Estou me aprofundando em **DDD, arquitetura hexagonal e sistemas orientados a eventos**;
 - 💬 Pergunte-me sobre backend, arquitetura de software ou Unreal;
-- 📫 Me encontre no <a href="https://www.linkedin.com/in/lisbooon/" target="_blank">LinkedIn</a>.
+- 📫 Me encontre no <a href="https://www.linkedin.com/in/wlisboon/" target="_blank">LinkedIn</a>.
 
 <br />
 <br />
@@ -56,6 +56,6 @@ Olá, me chamo **Wendel Lisbôa**, sou do Brasil e atualmente trabalho como **En
 
 **Projetos:**
 
-- **[Action Roguelike](https://github.com/lisboon/Roguelike)**: action roguelike em C++ e Unreal Engine 5.8, feito com o curso [Professional Game Development in C++ and Unreal Engine 5](https://tomlooman.com/courses/unrealengine-cpp/) do Tom Looman;
+- **[Action Roguelike](https://github.com/lisboon/Roguelike)**: action roguelike em C++ e Unreal Engine 5.8, em desenvolvimento;
 - **[Distributed Wagering Processor](https://github.com/lisboon/app-backend-challenge)**: wallets e apostas com efeito financeiro aplicado uma única vez, ledger imutável e outbox transacional, em NestJS, PostgreSQL e SQS;
 - **[NestJS Clean Architecture](https://github.com/lisboon/nestjs-clean-architecture)**: template de NestJS pronto para produção, com DDD, arquitetura hexagonal, Prisma e PostgreSQL.
